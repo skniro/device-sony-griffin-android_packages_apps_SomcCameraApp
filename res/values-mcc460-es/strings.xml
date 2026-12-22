@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_strings_accessibility_wifi_signal_disconnected_txt">Sin señal de WLAN</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_1_txt">La señal de WLAN tiene 1 barra</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_2_txt">La señal de WLAN tiene 2 barras</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_3_txt">La señal de WLAN tiene 3 barras</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_full_txt">La señal de WLAN está completa</string>
+    <string name="camera_strings_dialog_body_applicationnotification_network_txt">"Red
+Para conectarse a WLAN"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_airplane_on_txt">"WLAN está desactivado y el Modo de avión está activado.
+Cambie estos ajustes y toque suavemente en AJUSTES."</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_txt">"WLAN desactivado.
+Active WLAN desde los AJUSTES."</string>
+    <string name="camera_strings_dialog_title_qrcode_wifi_ready_error_txt">No se puede conectar a WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_short_txt">WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_txt">Solo WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_notsupported_txt">No se puede conectar a esta red WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_txt">Toque para conectar a la red WLAN \"%1$s\"</string>
+    <string name="camera_strings_runtime_permission_rationale_network_cta_txt">"Esta aplicación usa WLAN y datos celulares para enviar datos del usuario (por ejemplo, imágenes/videos grabados, datos de voz, información de la cuenta de los servicios en uso, etc.) a Internet.
+Tenga en cuenta que podrían aplicarse cargos por datos, según su operador de red o los contratos del proveedor de servicio de Internet."</string>
+    <string name="camera_strings_streaming_error_wifi_disconnected_txt">No hay conexión WLAN</string>
+</resources>

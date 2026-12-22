@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_strings_accessibility_wifi_signal_disconnected_txt">Сигнал WLAN отсутствует</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_1_txt">Сигнал WLAN 1 полоса</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_2_txt">Сигнал WLAN 2 полосы</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_3_txt">Сигнал WLAN 3 полосы</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_full_txt">Сигнал WLAN полный</string>
+    <string name="camera_strings_dialog_body_applicationnotification_network_txt">"Сеть
+Подключение к WLAN"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_airplane_on_txt">"WLAN отключен, режим полета включен.
+Измените эти настройки в разделе ПАРАМЕТРЫ."</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_txt">"Сеть WLAN отключена.
+Включите WLAN в разделе ПАРАМЕТРЫ."</string>
+    <string name="camera_strings_dialog_title_qrcode_wifi_ready_error_txt">Не удается подключиться к WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_short_txt">WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_txt">Только WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_notsupported_txt">Не удается подключиться к этой сети WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_txt">Коснитесь для подкл. к WLAN %1$s</string>
+    <string name="camera_strings_runtime_permission_rationale_network_cta_txt">"Это приложение использует локальную беспроводную сеть и мобильные данные для отправки пользовательских данных (например, записанных изображений/видео, голосовых данных, сведений об учетных записях используемых служб и т. д.) в Интернет.
+Обратите внимание, что с вас может взиматься плата за передачу данных в зависимости от условий контрактов, заключенных с вашим оператором сети или поставщиком интернет-услуг."</string>
+    <string name="camera_strings_streaming_error_wifi_disconnected_txt">Отсут. подключение WLAN</string>
+</resources>

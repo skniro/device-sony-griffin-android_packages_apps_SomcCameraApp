@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:orientation="horizontal" android:descendantFocusability="beforeDescendants" android:layout_width="fill_parent" android:layout_height="fill_parent" android:baselineAligned="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckedTextView android:gravity="start|center" android:id="@id/checked_text" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:longClickable="false" android:layout_width="@dimen/settings_detail_info_img_min_width" android:layout_height="fill_parent" android:text="" android:drawablePadding="@dimen/settings_detail_check_drawable_padding" android:drawableStart="?android:listChoiceIndicatorSingle" android:layoutDirection="inherit" android:paddingStart="@dimen/settings_detail_list_img_margin_start" android:paddingEnd="@dimen/settings_detail_list_img_margin_end" />
+    <TextView android:textAppearance="@style/TextAppearanceSettingsDetailItemDesc" android:textColor="@color/settings_dialog_list_item_text_color" android:gravity="start|center" android:id="@id/description" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/settings_list_item_single_height" />
+</LinearLayout>

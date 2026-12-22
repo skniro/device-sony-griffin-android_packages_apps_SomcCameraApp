@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/audio_level_gauge_normal_on_color" android:state_activated="true" />
+    <item android:drawable="@color/audio_level_gauge_normal_off_color" />
+</selector>

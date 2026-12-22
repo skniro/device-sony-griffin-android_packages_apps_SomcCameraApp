@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_00_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_01_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_02_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_03_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_04_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_05_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_06_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_07_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_08_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_09_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_10_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_11_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_12_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_13_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_14_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_15_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_16_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_17_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_18_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_19_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_20_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_21_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_22_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_23_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_24_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_25_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_26_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_27_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_28_icn" />
+    <item android:duration="30" android:drawable="@drawable/camera_aisuggestion_showup_3x4_29_icn" />
+</animation-list>

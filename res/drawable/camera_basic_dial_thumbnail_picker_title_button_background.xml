@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/dial_thumbnail_picker_title_button_size" android:width="@dimen/dial_thumbnail_picker_title_button_size" android:viewportWidth="48.0" android:viewportHeight="48.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00ffffff" android:pathData="M0 0H48V48H0V0Z" />
+    <path android:pathData="M0 46H48" android:strokeColor="#ffffffff" android:strokeWidth="2.0" />
+</vector>

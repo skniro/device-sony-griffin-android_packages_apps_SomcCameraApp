@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jp.co.sony.mc.camera.view.widget.AutoSwapPortraitFrameLayout android:tag="layout/ai_suggestion_sub_preview_layout_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layoutDirection="ltr">
+        <Space android:id="@id/sub_preview_surface_container_anchor" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="3:4" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <jp.co.sony.mc.camera.view.AiSuggestionSubPreviewLayout android:id="@id/ai_suggestion_sub_preview_layout" android:visibility="invisible" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/sub_preview_surface_container_anchor" app:layout_constraintEnd_toEndOf="parent">
+            <jp.co.sony.mc.camera.view.AiSuggestionSubPreviewSurfaceContainer android:id="@id/surface_view_container" android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="@id/page_indicator_container" app:layout_constraintEnd_toStartOf="@id/fold_button" />
+            <jp.co.sony.mc.camera.view.widget.PressDelegateFrameLayout android:id="@id/fold_button" android:visibility="invisible" android:clipChildren="false" android:layout_width="48.0dip" android:layout_height="48.0dip" android:layout_marginStart="8.0dip" android:layout_marginEnd="14.0dip" app:layout_constraintBottom_toTopOf="@id/page_indicator_container" app:layout_constraintEnd_toEndOf="parent">
+                <FrameLayout android:layout_gravity="end|bottom|center" android:clipChildren="false" android:layout_width="28.0dip" android:layout_height="28.0dip">
+                    <ImageView android:layout_gravity="end|bottom|center" android:id="@id/fold_image" android:visibility="visible" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/camera_ai_suggestion_close_subview_button" android:contentDescription="@string/camera_strings_accessibility_ai_suggestion_close_suggests_txt" />
+                    <ImageView android:layout_gravity="center" android:id="@id/fold_notice_image" android:visibility="visible" android:layout_width="40.0dip" android:layout_height="40.0dip" android:src="@drawable/camera_ai_suggestion_subview_new_suggestion_animation" android:contentDescription="@string/camera_strings_accessibility_ai_suggestion_new_suggest_txt" />
+                </FrameLayout>
+            </jp.co.sony.mc.camera.view.widget.PressDelegateFrameLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/page_indicator_container" android:paddingTop="@dimen/sub_preview_padding_top" android:paddingBottom="@dimen/sub_preview_padding_bottom" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/surface_view_container" app:layout_constraintStart_toStartOf="@id/surface_view_container">
+                <ImageView android:id="@id/indicator_1" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/camera_aisuggestion_subview_page_selected_icn" android:contentDescription="@null" android:alpha="0.0" />
+                <ImageView android:id="@id/indicator_2" android:layout_width="14.0dip" android:layout_height="14.0dip" android:src="@drawable/camera_aisuggestion_subview_page_unselected_icn" android:contentDescription="@null" android:alpha="0.0" />
+            </LinearLayout>
+        </jp.co.sony.mc.camera.view.AiSuggestionSubPreviewLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</jp.co.sony.mc.camera.view.widget.AutoSwapPortraitFrameLayout>

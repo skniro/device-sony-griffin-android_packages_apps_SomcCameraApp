@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_strings_accessibility_wifi_signal_disconnected_txt">Nėra „WLAN“ signalo</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_1_txt">Viena „WLAN“ signalo juostelė</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_2_txt">Dvi „WLAN“ signalo juostelės</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_3_txt">Trys „WLAN“ signalo juostelės</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_full_txt">Viso stiprumo „WLAN“ signalas</string>
+    <string name="camera_strings_dialog_body_applicationnotification_network_txt">"Tinklas
+Prisijungti prie „WLAN“"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_airplane_on_txt">"„WLAN“ išjungtas, įjungtas skrydžio režimas.
+Pakeiskite šiuos nustatymus spustelėję NUSTATYMAI."</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_txt">"„WLAN“ išjungtas.
+Įjunkite „WLAN“ pasirinkę NUSTATYMAI."</string>
+    <string name="camera_strings_dialog_title_qrcode_wifi_ready_error_txt">Negalima prisijungti prie „WLAN“</string>
+    <string name="camera_strings_network_usage_wifi_only_short_txt">„WLAN“</string>
+    <string name="camera_strings_network_usage_wifi_only_txt">Tik „WLAN“</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_notsupported_txt">Negalima prisijungti prie šio „WLAN“ tinklo</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_txt">Bakst., kad prisij. prie „WLAN“ tinklo „%1$s“</string>
+    <string name="camera_strings_runtime_permission_rationale_network_cta_txt">"Ši programa naudoja WLAN ir mobiliojo ryšio duomenis vartotojo duomenims (t. y. įrašytoms nuotraukoms ir (arba) vaizdo įrašams, balso duomenims, naudojamų paslaugų paskyros informacijai ir kt.) siųsti į internetą.
+Atminkite, kad jums gali taikomi mokesčiai už duomenis, priklausomai nuo jūsų tinklo operatoriaus ar interneto paslaugų teikėjo sutarčių."</string>
+    <string name="camera_strings_streaming_error_wifi_disconnected_txt">Nėra „WLAN“ ryšio</string>
+</resources>

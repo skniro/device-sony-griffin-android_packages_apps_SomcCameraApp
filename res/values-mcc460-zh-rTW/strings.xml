@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_strings_accessibility_wifi_signal_disconnected_txt">沒有WLAN信號</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_1_txt">WLAN信號為1格</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_2_txt">WLAN信號為2格</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_3_txt">WLAN信號為3格</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_full_txt">WLAN信號滿格</string>
+    <string name="camera_strings_dialog_body_applicationnotification_network_txt">"網路
+連線到WLAN"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_airplane_on_txt">"WLAN已關閉，且飛航模式已開啟。
+請輕觸[設定]以變更這些設定。"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_txt">"WLAN已關閉。
+請從[設定]開啟WLAN。"</string>
+    <string name="camera_strings_dialog_title_qrcode_wifi_ready_error_txt">無法連線到WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_short_txt">WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_txt">僅限WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_notsupported_txt">無法連線到此WLAN網路</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_txt">輕觸以連線至WLAN網路\"%1$s\"</string>
+    <string name="camera_strings_runtime_permission_rationale_network_cta_txt">"此應用程式使用WLAN和行動數據連線來發送使用者資料 (例如已拍攝的相片/影片、語音資料、使用中的服務的帳號資料等) 至網際網路。
+注意您可能會被收取數據費用 (視乎您的電信業者或網際網路服務供應商契約而定)。"</string>
+    <string name="camera_strings_streaming_error_wifi_disconnected_txt">沒有 WLAN 連線</string>
+</resources>

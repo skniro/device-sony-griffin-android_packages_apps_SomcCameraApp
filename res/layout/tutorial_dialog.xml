@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jp.co.sony.mc.camera.view.widget.CustomConstraintLayout android:tag="layout/tutorial_dialog_0" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/tutorial_dialog_pager_view" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/tutorial_dialog_pager_view" />
+    <include android:id="@id/tutorial_dialog_empty_custom_look_view" android:layout_width="fill_parent" android:layout_height="fill_parent" layout="@layout/tutorial_dialog_empty_custom_look_view" />
+</jp.co.sony.mc.camera.view.widget.CustomConstraintLayout>

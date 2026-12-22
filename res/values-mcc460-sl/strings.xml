@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="camera_strings_accessibility_wifi_signal_disconnected_txt">Ni signala WLAN</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_1_txt">Signal WLAN kaže 1 črtico</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_2_txt">Signal WLAN kaže 2 črtici</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_3_txt">Signal WLAN kaže 3 črtice</string>
+    <string name="camera_strings_accessibility_wifi_signal_level_full_txt">Poln signal WLAN</string>
+    <string name="camera_strings_dialog_body_applicationnotification_network_txt">"Omrežje
+Za vzpostavitev povezave z omrežjem WLAN"</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_airplane_on_txt">"Omrežje WLAN je izklopljeno, način za letenje pa vklopljen.
+Spremenite te nastavitve tako, da tapnete NASTAVITVE."</string>
+    <string name="camera_strings_dialog_body_qrcode_wifi_ready_wifi_off_txt">"Omrežje WLAN je izklopljeno.
+Vklopite omrežje WLAN v NASTAVITVAH."</string>
+    <string name="camera_strings_dialog_title_qrcode_wifi_ready_error_txt">Povezave z omrežjem WLAN ni mogoče vzpostaviti</string>
+    <string name="camera_strings_network_usage_wifi_only_short_txt">WLAN</string>
+    <string name="camera_strings_network_usage_wifi_only_txt">Samo WLAN</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_notsupported_txt">Povezave s tem omrežjem WLAN ni mogoče vzpostaviti</string>
+    <string name="camera_strings_qrcode_detect_text_wifi_txt">Tapnite za pov. z omrežjem WLAN »%1$s«</string>
+    <string name="camera_strings_runtime_permission_rationale_network_cta_txt">"Ta aplikacija za pošiljanje uporabniških podatkov (na primer posnetih slik/videoposnetkov, glasovnih podatkov, podatkov o računu uporabljenih storitev ipd.) v internet uporablja omrežje WLAN in prenos podatkov prek mobilnega omrežja.
+Zavedajte se, da vam lahko omrežni operater ali ponudnik internetnih storitev zaračuna prenos podatkov v skladu z vašo pogodbo z njimi."</string>
+    <string name="camera_strings_streaming_error_wifi_disconnected_txt">Ni povezave z omr. WLAN</string>
+</resources>
